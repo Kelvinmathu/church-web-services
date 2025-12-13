@@ -1,0 +1,143 @@
+<!--?xml version="1.0" encoding="UTF-8"?-->
+<!--
+  RentMate illustration (SVG)
+  - Elements: house, dashboard card, calendar, coin, check
+  - Colors: blue (primary), green, yellow, neutral gray
+  - Usage: hero illustration, docs, marketing, logo art
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">RentMate illustration</title>
+  <desc id="desc">Stylized illustration showing a house, rent dashboard card, calendar, and Mpesa-style coin/check — representing rent collection and reminders.</desc>
+
+  <defs>
+    <linearGradient id="gradBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"></stop>
+      <stop offset="100%" stop-color="#0EA5E9"></stop>
+    </linearGradient>
+
+    <linearGradient id="gradCoin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"></stop>
+      <stop offset="100%" stop-color="#F59E0B"></stop>
+    </linearGradient>
+
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="14" stdDeviation="28" flood-color="#000" flood-opacity="0.12"></feDropShadow>
+    </filter>
+
+    <clipPath id="roundedCard">
+      <rect x="0" y="0" width="540" height="360" rx="20" ry="20"></rect>
+    </clipPath>
+  </defs>
+
+  <!-- background subtle -->
+  <rect width="100%" height="100%" fill="#FAFAFB"></rect>
+
+  <!-- Right large dashboard card -->
+  <g transform="translate(340,170)">
+    <g filter="url(#softShadow)">
+      <rect x="0" y="0" width="540" height="360" rx="20" ry="20" fill="#FFFFFF" stroke="#E6E9EE"></rect>
+    </g>
+
+    <!-- top header bar -->
+    <rect x="0" y="0" width="540" height="72" rx="20" ry="20" fill="url(#gradBlue)"></rect>
+    <g transform="translate(24,18)" fill="#fff" opacity="0.95">
+      <rect width="96" height="36" rx="8" fill="#FFFFFF" opacity="0.08"></rect>
+      <rect x="116" width="160" height="16" rx="8" fill="#FFFFFF" opacity="0.12"></rect>
+    </g>
+
+    <!-- card content: left column (summary) -->
+    <g transform="translate(28,110)">
+      <!-- small tile: expected -->
+      <rect x="0" y="0" width="176" height="72" rx="12" fill="#F3F7FF"></rect>
+      <text x="16" y="26" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#334155">Expected</text>
+      <text x="16" y="48" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">KES 150,000</text>
+
+      <!-- small tile: collected -->
+      <rect x="200" y="0" width="176" height="72" rx="12" fill="#ECFDF5"></rect>
+      <text x="216" y="26" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#065F46">Collected</text>
+      <text x="216" y="48" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#065F46">KES 120,000</text>
+
+      <!-- small tile: arrears -->
+      <rect x="400" y="0" width="112" height="72" rx="12" fill="#FFF7ED"></rect>
+      <text x="416" y="26" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#92400E">Arrears</text>
+      <text x="416" y="48" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#92400E">KES 30,000</text>
+    </g>
+
+    <!-- card content: table mock -->
+    <g transform="translate(28,200)" fill="#0F172A" font-family="Inter, Helvetica, Arial, sans-serif">
+      <rect x="0" y="0" width="484" height="10" rx="4" fill="#F1F5F9"></rect>
+      <g transform="translate(0,18)">
+        <rect x="0" y="0" width="84" height="36" rx="8" fill="#F8FAFC"></rect>
+        <rect x="96" y="0" width="196" height="36" rx="8" fill="#F8FAFC"></rect>
+        <rect x="304" y="0" width="80" height="36" rx="8" fill="#F8FAFC"></rect>
+        <rect x="396" y="0" width="88" height="36" rx="8" fill="#F8FAFC"></rect>
+      </g>
+      <g transform="translate(0,66)" fill="#475569" font-size="13">
+        <text x="10" y="20">John Doe</text>
+        <text x="120" y="20">Apartment A • Unit 3</text>
+        <text x="330" y="20">KES 15,000</text>
+        <text x="420" y="20">Paid</text>
+      </g>
+
+      <g transform="translate(0,102)" fill="#475569" font-size="13">
+        <text x="10" y="20">Mary W.</text>
+        <text x="120" y="20">Block B • 1BR</text>
+        <text x="330" y="20">KES 12,000</text>
+        <text x="420" y="20">Unpaid</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Left: house illustration -->
+  <g transform="translate(60,220)">
+    <rect x="-8" y="-18" width="220" height="160" rx="18" ry="18" fill="#FFFFFF" stroke="#E6E9EE" filter="url(#softShadow)"></rect>
+    <!-- house base -->
+    <rect x="16" y="34" width="160" height="88" rx="8" fill="#EFF6FF"></rect>
+    <!-- roof -->
+    <path d="M16 40 L96 0 L176 40 Z" fill="url(#gradBlue)"></path>
+    <!-- door -->
+    <rect x="86" y="82" width="28" height="40" rx="4" fill="#0F172A"></rect>
+    <!-- window -->
+    <rect x="36" y="58" width="28" height="24" rx="3" fill="#FFFFFF" stroke="#C7D2FE"></rect>
+    <rect x="136" y="58" width="28" height="24" rx="3" fill="#FFFFFF" stroke="#C7D2FE"></rect>
+    <!-- small chimney -->
+    <rect x="150" y="10" width="12" height="24" fill="#0EA5E9" rx="2"></rect>
+  </g>
+
+  <!-- Top-left: calendar -->
+  <g transform="translate(160,90)">
+    <rect x="0" y="0" width="120" height="110" rx="12" fill="#FFFFFF" stroke="#E6E9EE"></rect>
+    <rect x="0" y="0" width="120" height="28" rx="12" fill="#ECFEFF"></rect>
+    <circle cx="24" cy="14" r="4" fill="#06B6D4"></circle>
+    <circle cx="48" cy="14" r="4" fill="#06B6D4"></circle>
+    <text x="14" y="46" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#0F172A">Due</text>
+    <text x="18" y="70" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">1st</text>
+    <rect x="82" y="70" width="22" height="22" rx="6" fill="#10B981"></rect>
+    <path d="M88 78 l4 6 l8-10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+
+  <!-- Coin / payment badge -->
+  <g transform="translate(980,120)">
+    <circle cx="0" cy="0" r="46" fill="url(#gradCoin)" stroke="#F59E0B" stroke-width="1"></circle>
+    <text x="-14" y="8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">K</text>
+    <text x="-2" y="8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">S</text>
+  </g>
+
+  <!-- Bottom accents (checks and lines) -->
+  <g transform="translate(240,520)">
+    <rect x="0" y="0" width="720" height="72" rx="12" fill="#FFFFFF" stroke="#E6E9EE"></rect>
+    <g transform="translate(24,14)" fill="#475569" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13">
+      <text x="0" y="16">Auto-reminders</text>
+      <text x="160" y="16">Mpesa reconciliation</text>
+      <text x="420" y="16">Monthly statements</text>
+    </g>
+    <g transform="translate(24,36)">
+      <rect x="0" y="6" width="24" height="24" rx="6" fill="#10B981"></rect>
+      <path d="M6 18 l4 4 l10-10" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+      <rect x="160" y="6" width="24" height="24" rx="6" fill="#10B981"></rect>
+      <path d="M166 18 l4 4 l10-10" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+      <rect x="320" y="6" width="24" height="24" rx="6" fill="#10B981"></rect>
+      <path d="M326 18 l4 4 l10-10" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+    </g>
+  </g>
+</svg>
