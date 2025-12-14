@@ -1,86 +1,68 @@
-// components/HeroSlider.tsx
 'use client'
 
-import { useEffect, useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+import Image from 'next/image'
+import { motion } from 'framer-motion'
 
-const slides = [
-  {
-    id: 1,
-    image: '/images/slide1.jpg',
-    title: 'Professional Survey & Mapping Services',
-    subtitle: 'Accurate, reliable, and timely survey solutions you can trust.'
-  },
-  {
-    id: 2,
-    image: '/images/slide2.png',
-    title: 'Modern Equipment & Experienced Professionals',
-    subtitle: 'Delivering precision using the latest surveying technology.'
-  },
-  {
-    id: 3,
-    image: '/images/slide3.jpg',
-    title: 'Trusted by Construction & Consultancy Firms',
-    subtitle: 'Supporting projects with dependable survey data.'
-  }
-]
-
-export default function HeroSlider() {
-  const [index, setIndex] = useState(0)
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setIndex((prev) => (prev + 1) % slides.length)
-    }, 6000)
-    return () => clearInterval(interval)
-  }, [])
-
+export default function Hero() {
   return (
-    <section className="relative h-[90vh] w-full overflow-hidden">
-      <AnimatePresence>
-        <motion.div
-          key={slides[index].id}
-          initial={{ x: '100%' }}
-          animate={{ x: 0 }}
-          exit={{ x: '-100%' }}
-          transition={{ duration: 1, ease: 'easeInOut' }}
-          className="absolute inset-0"
-        >
-          <div
-            className="h-full w-full bg-cover bg-center"
-            style={{ 
-              backgroundImage: `url(${slides[index].image})`,
+    <section className="relative h-screen w-full overflow-hidden">
+      {/* Background Image */}
+      <Image
+        src="/images/hero-worship.jpg"
+        alt="Church worship service"
+        fill
+        priority
+        className="object-cover"
+      />
 
-             }}
+      {/* Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70" />
+
+      {/* Content */}
+      <div className="relative z-10 flex h-full items-center">
+        <div className="container mx-auto px-6 max-w-4xl">
+          <motion.h1
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className="text-white text-4xl md:text-6xl font-bold leading-tight"
           >
-            <div className="h-full w-full bg-black/60 flex items-center">
-              <div className="container mx-auto px-6">
-                <h1 className="text-white text-4xl md:text-6xl font-bold max-w-3xl">
-                  {slides[index].title}
-                </h1>
-                <p className="text-gray-200 mt-6 text-lg max-w-2xl">
-                  {slides[index].subtitle}
-                </p>
+            Raising a People of Purpose, <br className="hidden md:block" />
+            Faith, and Impact
+          </motion.h1>
 
-                <div className="mt-8 flex flex-wrap gap-4">
-                  <a
-                    href="tel:+254792546773"
-                    className="bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-xl font-semibold transition"
-                  >
-                    Call Now
-                  </a>
-                  <a
-                    href="https://wa.me/254792546773"
-                    className="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-xl font-semibold transition"
-                  >
-                    WhatsApp Us
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </motion.div>
-      </AnimatePresence>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="mt-6 text-lg md:text-xl text-gray-200 max-w-2xl"
+          >
+            A Christ-centered ministry committed to spiritual growth, strong leadership,
+            and transforming lives through the Word of God.
+          </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+            className="mt-10 flex flex-wrap gap-4"
+          >
+            <a
+              href="/sermons"
+              className="rounded-full bg-yellow-500 px-8 py-4 text-sm font-semibold text-black hover:bg-yellow-400 transition"
+            >
+              Watch Latest Sermon
+            </a>
+
+            <a
+              href="/contact"
+              className="rounded-full border border-white px-8 py-4 text-sm font-semibold text-white hover:bg-white hover:text-black transition"
+            >
+              Visit Us This Sunday
+            </a>
+          </motion.div>
+        </div>
+      </div>
     </section>
   )
 }

@@ -1,19 +1,21 @@
-import Navbar from "@/components/navbar";
-import Hero from "@/components/Hero";
-import { ServicesSection } from "@/components/ServicesSection";
-import { WhyChooseUs } from "@/components/WhyChooseUs";
-import { ProjectsPreview } from "@/components/ProjectsPreview"
-import Footer from "@/components/footer";
+import Header from '@/components/navbar'
+import Hero from '@/components/Hero'
+import Welcome from '@/components/Welcome'
+import Ministries from '@/components/Ministries'
+import SermonsPreview from '@/components/SermonsPreview'
+import EventsCalendar from '@/components/EventsCalendar'
+import Branches from '@/components/Branches'
 
 export default function Home() {
   return (
-    <main className="bg-white">
-      <Navbar />
+    <>
+      <Header />
       <Hero />
-      <ServicesSection/>
-      <WhyChooseUs/>
-      <ProjectsPreview/>
-      <Footer />
-    </main>
-  );
+      <Welcome/>
+      <Ministries/>
+      <SermonsPreview/>
+      <EventsCalendar/>
+      <Branches/>
+    </>
+  )
 }
